@@ -1,1 +1,2 @@
-module.exports = 'Ecored Base PKG'
+module.exports =
+  'Articulación de actores y redes territoriales en agroforestería'
